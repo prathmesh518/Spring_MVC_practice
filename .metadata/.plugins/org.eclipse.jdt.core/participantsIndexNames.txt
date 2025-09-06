@@ -1,0 +1,7 @@
+INDEX VERSION 1.134
+C:\Users\Prathmesh\Spring MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2061037851.index
+\studentmanagementsystemprogect\src\main\java
+C:\Users\Prathmesh\Spring MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1554654948.index
+\basicsofspringmvc1\src\main\java
+C:\Users\Prathmesh\Spring MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2399028113.index
+\studentmanagementsystemprogect\src\main\java
